@@ -1,6 +1,6 @@
 # MatrixQubit
 
-## English EN
+## English 🇬🇧
 
 MatrixQubit is a software development company focused on building modern, practical,  
 and scalable digital solutions for real-world use.
@@ -25,7 +25,7 @@ internal tools, and selected open-source components.
 
 # MatrixQubit
 
-## Suomi FI
+## Suomi 🇫🇮
 
 MatrixQubit on ohjelmistokehitykseen keskittyvä yritys, joka rakentaa moderneja,  
 käytännöllisiä ja skaalautuvia digitaalisia ratkaisuja todellisiin tarpeisiin.
